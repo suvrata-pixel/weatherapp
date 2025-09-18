@@ -13,11 +13,12 @@ function App() {
   });
 
   
+  const [city, setcity] = useState("Thalassery");
+  const [searchCity, setSearchCity] = useState("");
 
-
-  useEffect(()=> {
-    async function getdata() {
-      const Api = "https://api.openweathermap.org/data/2.5/weather?&appid=d36e83c086f6b2b9605b9db089582718&q=Thalassery,India&units=metric"
+  //useEffect(()=> {
+    async function getdata(selectedCity) {
+      const Api = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=d36e83c086f6b2b9605b9db089582718&units=metric`;
       
       try
       {
@@ -31,11 +32,23 @@ function App() {
       }
       catch(err)
       {
-        console.log(err)
+        console.log("Error:",err)
+        alert("City not found, try again!")
       }
     }
-    getdata()
-  }, [])
+    //getdata()
+  //}, [])
+
+  useEffect(()=> {
+    getdata(city);
+  }, [city]);
+
+  const handleSearch = () => {
+    if (searchCity.trim() !== "")
+    {
+      setcity(searchCity);
+    }
+  }
 
 
 
@@ -43,6 +56,18 @@ function App() {
   return(
     <div className='home-container'>
     <div className='main-container'>
+
+
+    <div className="searchbar">
+      <input
+        type='text'
+        value={searchCity}
+        onChange={(e) => setSearchCity(e.target.value)}
+        placeholder='Enter City name'
+      />
+      <button onClick={handleSearch}> Search </button>
+    </div>
+
       <div className='card'> 
         <h1> {weatherdata?.name} </h1>
         <h1> {weatherdata?.main?.temp} °C </h1>

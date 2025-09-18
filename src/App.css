@@ -68,3 +68,61 @@ h6
   }
 
 }
+
+
+
+
+
+.searchbar {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding-left: 10px;
+}
+
+
+.searchbar input {
+  flex: 1;
+  padding: 10px 14px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.searchbar input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.searchbar input:focus {
+  border-color: #0077ff;
+  background: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 5px rgba(0, 119, 255, 0.5);
+}
+
+
+.searchbar button {
+  padding: 10px 16px;
+  background: #0077ff;
+  color: black;
+  font-size: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.searchbar button:hover {
+  background: #005fcc;
+  transform: translateY(-2px);
+}
+
+.searchbar button:active {
+  transform: scale(0.95);
+}
