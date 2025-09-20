@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/weatherapp/static/css/main.031f2f4f.css",
-    "main.js": "/weatherapp/static/js/main.51a55078.js",
+    "main.css": "/weatherapp/static/css/main.ed553434.css",
+    "main.js": "/weatherapp/static/js/main.3ba39573.js",
     "static/js/453.278c62c6.chunk.js": "/weatherapp/static/js/453.278c62c6.chunk.js",
     "static/media/weatherappbg.jpg": "/weatherapp/static/media/weatherappbg.22ea34f27d793954aed6.jpg",
     "index.html": "/weatherapp/index.html",
-    "main.031f2f4f.css.map": "/weatherapp/static/css/main.031f2f4f.css.map",
-    "main.51a55078.js.map": "/weatherapp/static/js/main.51a55078.js.map",
+    "main.ed553434.css.map": "/weatherapp/static/css/main.ed553434.css.map",
+    "main.3ba39573.js.map": "/weatherapp/static/js/main.3ba39573.js.map",
     "453.278c62c6.chunk.js.map": "/weatherapp/static/js/453.278c62c6.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.031f2f4f.css",
-    "static/js/main.51a55078.js"
+    "static/css/main.ed553434.css",
+    "static/js/main.3ba39573.js"
   ]
 }
